@@ -10,12 +10,7 @@ The chapters in this book cover diverse real-world use cases—from customer ser
 [![Download PDF – Copilot Studio Book](https://img.shields.io/badge/Download%20Now-PDF-blue?style=for-the-badge&logo=github)](https://github.com/PriyaranjanKS/Copilot_Zero_to_Hero/releases/tag/Copilot)
 
 > **Click the button above** to download the entire book from GitHub Releases.
-
-<img 
-  src="https://github.com/user-attachments/assets/f068db16-bd07-459e-bb82-309e39d811c9"
-  alt="Agents"
-  width="400"
-/>
+<img width="1024" height="1536" alt="Copilot" src="https://github.com/user-attachments/assets/847ff9bf-88c7-4335-b0f4-3dc74ac51409" />
  
 Below is the detailed Table of Contents.
 
