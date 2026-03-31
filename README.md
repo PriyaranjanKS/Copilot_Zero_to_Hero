@@ -7,7 +7,7 @@ Welcome to *Microsoft Copilot Studio Agents: Zero to Hero*. This book is your on
 The chapters in this book cover diverse real-world use cases—from customer service and invoice anomaly detection to sales analysis and material procurement—demonstrating how to integrate advanced technologies such as Azure OpenAI, Anthropic Claude,Meta Llama and Google Gemini API with the Microsoft Power Platform. Each chapter explains how to configure data sources, build conversation flows using adaptive cards, implement dynamic topic routing, and deploy your copilot to various channels.
 
 ## :sparkles: **Download the PDF** :sparkles:
-[![Download PDF – Copilot Studio Book](https://img.shields.io/badge/Download%20Now-PDF-blue?style=for-the-badge&logo=github)](https://github.com/PriyaranjanKS/CopilotStudio/releases/tag/CopilotStudioAgents)
+[![Download PDF – Copilot Studio Book](https://img.shields.io/badge/Download%20Now-PDF-blue?style=for-the-badge&logo=github)](https://github.com/PriyaranjanKS/Copilot_Zero_to_Hero/releases/tag/Copilot)
 
 > **Click the button above** to download the entire book from GitHub Releases.
 
